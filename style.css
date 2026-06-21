@@ -1,0 +1,1985 @@
+@font-face {
+
+    font-family: "shabnam";
+    src: url(./Font/7cc36aac9d6a9ec8-s.p.woff2);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "shabnam";
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+:root {
+
+
+    --bg: #ffffff;
+    --text: #111;
+    --card: #f1f1f1;
+    
+}
+
+body {
+    background-color: var(--bg);
+    width: 100%;
+    color: var(--text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    
+}
+
+
+
+
+
+.navbar {
+
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index:999;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--bg);
+    box-shadow: 0 20px 10px rgba(0, 0, 0, 0.1);
+
+
+}
+
+
+
+
+.nav-links {
+
+
+    list-style: none;
+    margin-top: 13px;
+    direction: rtl;
+    margin-right: 40px;
+    display: flex;
+    gap: 40px;
+
+
+
+}
+
+
+.nav-links a {
+
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    transition: color 0.3s;
+    color: var(--text);
+    position: relative;
+}
+
+
+
+
+.nav-links a:hover {
+    color: green;
+
+
+}
+
+.nav-links a::after {
+    content: '';
+    /* محتوای خالی برای ایجاد خط */
+    position: absolute;
+    bottom: 0;
+    /* خط زیر متن قرار می‌گیره */
+    left: 0;
+    /* از چپ شروع می‌شه */
+    width: 0;
+    /* ابتدا عرض صفر (برای انیمیشن) */
+    height: 2px;
+    /* ضخامت خط – می‌تونید تغییر بدید، مثلاً 3px */
+    background-color:green;
+    /* رنگ سبز برای خط */
+    transition: width 0.4s ease;
+    /* انیمیشن برای گسترش از چپ به راست */
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+    /* وقتی موس روش می‌ره، عرض خط به 100% می‌رسه */
+}
+
+
+.logo {
+
+    direction: rtl;
+    margin-right: 30px;
+
+}
+
+
+.h1 {
+    color: green;
+    font-size: 25px;
+    font-weight: 700;
+
+}
+
+.leftnav {
+    display: flex;
+    gap: 20px;
+    margin-left: 30px;
+
+}
+
+.hamburger {
+
+    background-color: none;
+    border: none;
+    cursor: pointer;
+
+}
+
+
+
+
+
+.btn {
+
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    height: 50px;
+    width: 50px;
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.btn:hover {
+    transform: scale(1.15);
+}
+
+
+.box {
+    background-color: green;
+    text-align: center;
+    padding: 15px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+
+.box:hover {
+    background-color: #16e76de7;
+
+
+}
+
+
+
+.main {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 15px;
+    overflow: hidden;
+}
+
+
+
+
+
+
+.sc {
+    margin: 50px 70px;
+    position: relative;
+    border-radius: 20px;
+    background: linear-gradient(to left, rgb(0, 128, 75), rgb(0, 255, 234));
+    display: flex;
+    flex-direction:row-reverse;
+    padding: 100px 0px;
+    gap: 100px;
+}
+
+
+.sc img {
+    border-radius: 20px;
+    width: 90%;
+}
+
+
+
+
+.swiper-pagination{
+    position: absolute;
+    bottom: 20px; /* فاصله از پایین باکس */
+    left: 0;
+    right: 0;
+}
+
+
+.title {
+
+    text-align: right;
+    padding-top: 130px;
+    padding-right: 50px;
+    color: white;
+    font-size: 20px;
+    line-height: 50px;
+  
+
+}
+
+.font {
+    text-align: center;
+
+}
+
+.font h1 {
+    font-size: 50px;
+    line-height: 100px;
+}
+
+
+
+.font p {
+    font-size: 20px;
+    line-height: 90px;
+}
+
+
+
+.swiper-pagination {
+
+    /* ... بقیه استایل ها ... */
+    direction: rtl;
+    /* اضافه کردن این خط */
+
+    display: flex;
+    /* برای چیدمان افقی نقطه‌ها */
+    justify-content: center;
+    /* مرکزیت افقی نقطه‌ها */
+    align-items: center;
+    /* مرکزیت عمودی نقطه‌ها */
+
+    background-color: rgba(255, 255, 255, 0.2);
+    /* پس‌زمینه شفاف سفید برای کانتینر نقطه‌ها */
+    border-radius: 50px;
+    /* گوشه‌های کاملاً گرد برای کانتینر نقطه‌ها */
+    padding: 8px 18px;
+    /* فاصله داخلی کانتینر */
+    width: fit-content;
+    /* عرض کانتینر متناسب با محتوا */
+
+    position: absolute;
+    /* موقعیت‌یابی مطلق نسبت به .sc */
+    bottom: 30px;
+    /* 30 پیکسل از پایین .sc */
+    left: 50%;
+    /* شروع از مرکز افقی */
+    transform: translateX(-50%);
+    /* انتقال به عقب به اندازه نصف عرض خودش برای مرکزیت دقیق */
+
+    margin: 0 !important;
+    /* override کردن margin پیش‌فرض Swiper */
+    z-index: 10;
+    /* برای اطمینان از نمایش روی بقیه محتوا */
+    box-sizing: border-box;
+}
+
+.swiper-pagination-bullet {
+    width: 12px;
+    /* عرض هر نقطه */
+    height: 12px;
+    /* ارتفاع هر نقطه */
+    border-radius: 50%;
+    /* دایره‌ای کردن */
+    background-color: transparent;
+    /* پس‌زمینه شفاف برای نقطه‌های غیرفعال */
+    border: 2px solid #fff;
+    /* حاشیه سفید برای نقطه‌های غیرفعال */
+    opacity: 1 !important;
+    /* override کردن opacity پیش‌فرض Swiper */
+    margin: 0 6px !important;
+    /* فاصله بین نقطه‌ها */
+    cursor: pointer;
+    /* تغییر نشانگر ماوس */
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    /* انیمیشن نرم */
+    outline: none;
+    /* حذف outline روی کلیک/فوکوس */
+    flex-shrink: 0;
+    /* جلوگیری از کوچک شدن نقطه‌ها */
+    box-sizing: border-box;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #fff;
+    /* پر کردن نقطه فعال با سفید */
+    border-color: #fff;
+    /* حاشیه سفید برای نقطه فعال (یکدست شدن) */
+    opacity: 1 !important;
+    /* اطمینان از opacity کامل */
+}
+
+
+.slide {
+
+
+    direction: rtl;
+    text-align: center;
+
+
+
+}
+
+.slide h1 {
+
+    line-height: 5;
+    font-weight: bold;
+    font-size: 50px;
+
+
+
+}
+
+.section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+}
+
+
+.cards {
+    margin-right: 20px;
+
+}
+
+
+
+
+.card-item {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    margin: 20px 0px;
+    padding: 0px;
+}
+
+
+
+
+.card-svg {
+    padding: 40px 80px;
+    margin: 0px;
+    align-items: center;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    flex-direction:column;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid transparent;
+    background-color: var(--bg);
+    transition: all 0.3s ease; /* تغییر اصلی: از all استفاده کنید */
+    animation: fadeInFromLeftBottom 0.05s ease-out;
+}
+
+.card-svg a {
+    text-decoration: none;
+    color: black;
+}
+
+.card-svg.animate {
+
+
+    animation: fadeInDown 0.5s ease-out;
+    /* مدت 0.5 ثانیه */
+    padding: 15px 70px;
+}
+
+
+
+
+
+.card-svg:hover {
+    border-color: rgb(53, 185, 75);
+    box-shadow: 0 4px 12px rgba(53, 88, 185, 0.3);
+    transform: translateY(-5px);
+
+}
+
+
+
+/* هاور روی svg داخل card-svg */
+.card-svg:hover .svg-icon {
+
+    fill: white;
+    stroke: white;
+    transform: scale(1.1);
+    transition: all 0.3s ease 1s;
+    /* اینم با ۱ ثانیه تأخیر */
+}
+
+.card-svg p {
+
+    font-weight: bold;
+    padding-top: 15px;
+
+}
+
+.card-svg svg {
+
+
+    transition: background-color 0.2s;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 5px;
+    margin-left: 5px;
+    background-color: rgb(237, 248, 237);
+    transition: all 0.6s ease;
+
+
+
+
+}
+
+.card-svg:hover {
+
+    border-color: rgb(53, 185, 75);
+    box-shadow: 0 8px 20px rgba(53, 185, 75, 0.3);
+    transform: translateY(-8px);
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.5s ease 0.3s;
+}
+
+
+.card-svg:hover svg {
+    background-color: green;
+    /* سبز*/
+    fill: white;
+    /* سفید */
+    stroke: white;
+    /* سفید */
+    transition: all 0.3s ease;
+    /* فوری */
+}
+
+.svg-icon path {
+    transition: fill 0.3s ease, stroke 0.3s ease;
+}
+
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        /* ابتدا کاملاً محو */
+        transform: translateY(-100px);
+        /* از بالا (50px بالاتر) شروع کن */
+    }
+
+    to {
+        opacity: 1;
+        /* در نهایت کاملاً نمایان */
+        transform: translateY(0);
+        /* به موقعیت اصلی برگرد */
+    }
+}
+
+
+
+.hadaf-section {
+    margin-top: 90px;
+    padding: 0 150px;
+    direction: rtl;
+}
+
+.section {
+    display: grid;
+
+    grid-template-columns: repeat(2,1fr);
+    gap: 50px; /* فاصله بین متن و عکس */
+}
+
+.taki1 {
+    text-align: right;
+    font-size: 20px;
+}
+
+.taki1 p {
+    color: var(--text);
+    line-height: 1.6 !important; /* overwrite کردن استایل inline */
+}
+
+.taki2 {
+    width: 500px; /* عرض ثابت برای عکس */
+    background-color: var(--bg);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+    overflow: hidden;
+    align-self: center; /* وسط‌چین عمودی */
+}
+
+.taki2 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    background-color: var(--bg);
+}
+
+.taki2:hover {
+    transform: scale(1.02);
+}
+
+.title-hadaf {
+    display:flex;
+    gap: 20px;
+    justify-content: left;
+    margin-top:40px;
+    cursor: pointer;
+    /* حذف margin-right: 320px */
+}
+
+.Bishtar {
+
+
+    padding: 8px 20px;
+    font-weight: bold;
+    border: 1px solid black;
+    border-radius: 20px;
+    transition: background-color 0.10s;
+
+
+}
+
+.Bishtar:hover {
+    background-color: green;
+}
+
+
+
+
+.ertebat {
+
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid rgb(34, 179, 70);
+    color: rgb(34, 179, 70);
+    transition: background-color 0.10s;
+
+}
+
+
+.ertebat:hover {
+    background-color: #43d678;
+    color: white;
+}
+
+
+
+
+
+.content {
+    margin-top: 150px;
+    direction: rtl;
+    padding: 50px 60px;
+    position: relative;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    border-radius: 20px;
+    background: linear-gradient(to left, #16a34a, #43d678);
+    
+    /* flexbox برای چیدمان */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    
+    /* انیمیشن */
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 1s ease, transform 2s ease;
+    animation-delay: 0.2s;
+}
+
+
+
+/* بخش متن (h1 و p) */
+.content .text-section {
+    display: flex;
+    flex-direction: column;
+    text-align: right; /* راست‌چین */
+    flex: 1; /* متن فضا رو پر کنه */
+}
+
+.content h1 {
+    font-size: 38px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 18px;
+    font-weight: bold;
+    opacity: 0.9;
+    line-height: 1.4;
+}
+
+/* دکمه */
+.box-content {
+    padding: 15px 40px;
+    border-radius: 40px;
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.2); /* شفاف */
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+    flex-shrink: 0; /* دکمه کوچک نشه */
+}
+
+.box-content:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+    transform: scale(1.05);
+}
+
+/* فعال شدن انیمیشن */
+.content.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* برای اینکه h1 و p بدون flex و با text-align راست باشه، 
+   می‌تونیم از structure ساده استفاده کنیم */
+
+
+
+.paragraf {
+
+    margin-top: 200px;
+    margin-bottom: 30px;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 25px;
+    line-height: 50px;
+
+}
+
+
+.img-section {
+
+
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-left: 70px;
+    margin-top: 40px;
+    margin-bottom: 90px;
+
+
+}
+
+.img-div {
+
+
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    background-color: var(--bg);
+
+    overflow: hidden;
+    transition:
+        transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+        box-shadow 0.4s ease;
+
+
+
+}
+
+.img-div img {
+    border-radius: 20px;
+    width: 280px;
+    height: 300px;
+
+    transition:
+        transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+        filter 0.4s ease;
+
+}
+
+/* ===== کانتینر عکس برای سایه ===== */
+.img-div .image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 30px 30px 0 0;
+}
+
+/* ===== HOVER روی کل div ===== */
+.img-div:hover {
+    transform: translateY(0px);
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.2),
+        0 30px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== HOVER روی عکس ===== */
+.img-div:hover img {
+    transform: scale(1.1);
+}
+
+/* ===== سایه روی عکس در hover ===== */
+.img-div:hover .image-wrapper::after {
+    background: rgba(0, 0, 0, 0.3);
+    box-shadow:
+        inset 0 0 30px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+.footer-div {
+
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 40px;
+    background-color: var(--bg);
+
+}
+
+
+.footer-div p {
+
+    padding-top: 30px;
+    line-height: 6px;
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+
+
+.button {
+    direction: rtl;
+    margin-top: 50px;
+    padding: 15px;
+    margin: 40px 30px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: rgb(249 250 251);
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s;
+    background-color: var(--card);
+    color: var(--text);
+    position: relative;
+
+}
+
+.button svg {
+    transition: transform 0.3s ease;
+    width: 20px;
+    height: 20px;
+}
+
+
+
+/* ===== HOVER روی دکمه ===== */
+.button:hover {
+    background-color: white;
+    color: white;
+    /* متن سفید */
+    box-shadow:
+        0 8px 20px rgba(4, 120, 87, 0.4),
+        0 4px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(0px);
+}
+
+.img-div:hover svg {
+    transform: translateX(5px);
+    /* آیکون حرکت کنه */
+    stroke: white;
+}
+
+/* ===== HOVER روی کل کارت - دکمه هم سفید بشه ===== */
+.img-div:hover.button {
+    color: white;
+    box-shadow:
+
+        0 8px 20px rgba(4, 120, 87, 0.4);
+    0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
+
+.button:hover {
+    background-color: rgb(4 120 87);
+}
+
+
+
+.line {
+    border-bottom: 4px solid #10b981;
+    border-radius: 20px;
+    margin: 10px 115px;
+}
+
+
+
+
+.btn-pr {
+  direction: rtl;
+  display: block;
+  margin: 0px auto;
+  color: #047857;
+  border-radius: 20px;
+  padding: 10px 15px;
+  border: #17a64c;
+  font-weight: bold;
+  font-size: 20px;
+  background-color: #ecfdf5;
+  transition: background-color 0.1s;
+
+}
+
+.btn-pr:hover {
+    color: white;
+    background-color: rgb(4 120 87);
+
+}
+
+.btn-pr:hover svg {
+    transform: translatex(-5px);
+    /* آیکون حرکت کنه */
+    stroke: white;
+
+}
+
+
+.finish-section {
+
+    margin-top: 200px;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+
+
+}
+
+.finish-three {
+
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    gap: 0px;
+    margin-left:90px;
+    margin-top: 40px;
+    margin-bottom: 90px;
+    background-color: var(--bg);
+
+
+
+}
+
+
+.finish-three-box {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--card);
+
+
+    /* سایه اولیه ملایم */
+    box-shadow:
+        0 4px 6px rgba(0, 0, 0, 0.06),
+        0 10px 20px rgba(0, 0, 0, 0.04);
+
+    transition:
+        transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+        box-shadow 0.4s ease;
+
+    overflow: hidden;
+    /* <-- این مهمه: جلوی بیرون زدن عکس رو میگیره */
+
+}
+
+
+/* ===== استایل کانتینر عکس (برای سایه روی عکس) ===== */
+.finish-three-box .image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+}
+
+/* 1. سایه div پررنگتر بشه */
+.finish-three-box:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.2),
+        0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* 2. عکس زوم کنه جلو */
+.finish-three-box:hover img {
+    transform: scale(1.1);
+}
+
+/* 3. عکس سیاه بشه و دورش سایه بیفته */
+.finish-three-box:hover .image-wrapper::after {
+    background: rgba(0, 0, 0, 0.3);
+    /* سیاه شدن عکس */
+    box-shadow:
+        inset 0 0 30px rgba(0, 0, 0, 0.5),
+        /* سایه داخل از لبه‌ها */
+        0 0 20px rgba(0, 0, 0, 0.3);
+    /* سایه بیرون دور عکس */
+}
+
+
+/* افکت کجی برای کارت اول (چپ) - کج به سمت راست */
+.finish-three-box.tilt-left {
+    transform: perspective(1000px) rotateY(17deg);
+    transform-origin: left center;
+}
+
+/* افکت کجی برای کارت سوم (راست) - کج به سمت چپ */
+.finish-three-box.tilt-right {
+    transform: perspective(1000px) rotateY(-17deg);
+    transform-origin: right center;
+}
+
+
+
+.finish-three-box img {
+
+    border-radius: 20px;
+    width: 400px;
+    height: 250px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    /* انیمیشن نرم برای scale */
+    transition:
+        transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+        filter 0.4s ease;
+
+}
+
+
+
+
+
+
+.f-footer {
+
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    font-size: 20px;
+    line-height: 40px;
+    border-radius: 20px;
+}
+
+.svg {
+    direction: rtl;
+    font-size: 15px;
+    text-align: end;
+    padding-left: 20px;
+    padding-bottom: 10px;
+}
+
+.svg span {
+    color: #9ca6bb;
+}
+
+.svg svg {
+    fill: #43d678;
+
+}
+
+
+.p {
+  
+    direction: rtl;
+    display:block;
+    margin: 0px auto;
+    padding:10px 40px;
+    border: none;
+    border-radius: 20px;
+    color: #047857;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: #ecfdf5;
+    transition: background-color 0.1s;
+    transition: transform 0.3s ease-in-out;
+
+
+}
+
+.p:hover {
+    color: white;
+    background-color: rgb(4 120 87);
+
+}
+
+.p:hover svg {
+    transform: translatex(-5px);
+    /* آیکون حرکت کنه */
+    stroke: white;
+}
+
+
+
+
+
+.footer {
+
+    margin-top: 240px;
+    color: #fff;
+    background: linear-gradient(to left, #1fbd59, #17a64c);
+
+}
+
+.footer-section {
+    direction: rtl;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+    justify-content: space-between;
+
+
+}
+
+.footer-div-f {
+
+    padding: 0px 10px;
+
+
+
+
+}
+
+.footer-div-f h3 {
+    font-size: 25px;
+    line-height: 50px;
+    font-weight: bold;
+
+
+}
+
+.footer-div-f h1 {
+    font-size: 35px;
+    line-height: 50px;
+}
+
+
+.footer-links {
+    line-height: 30px;
+}
+
+.footer-links-a li {
+    list-style: none;
+    cursor: pointer;
+    line-height: 30px;
+}
+
+.footer-links li {
+    list-style: none;
+}
+
+.footer-div-f span {
+    font-size: 20px;
+    line-height: 40px;
+    font-weight: bold;
+}
+
+.footer-svg {
+    text-align: center;
+    display: flex;
+    cursor: pointer;
+    gap: 10px;
+      
+    
+ 
+}
+
+
+.footer-font {
+    text-align: center;
+    direction: rtl;
+    padding-bottom: 50px;
+    padding-top: 30px;
+
+}
+
+
+.footer-font h3 {
+    font-size: 15px;
+    color: #ffffffc5;
+
+
+}
+
+.footer-font span {
+    color: white;
+    border-bottom: 1px solid white;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 768px) {
+    
+   
+
+    .navbar {
+        padding: 15px;
+        justify-content: space-between;
+        
+    }
+    
+    .hamburger {
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .hamburger svg {
+        width: 30px;
+        height: 30px;
+        stroke: black;
+        stroke-width: 2;
+        margin-right: 0;
+        fill: none;
+    }
+
+    .nav-links {
+        display: none;
+     
+    }
+    
+    
+    .box {
+        font-size: 13px;
+        padding: 10px 15px;
+        height: auto;
+        white-space: nowrap;
+    }
+
+    .h1 {
+        margin-top: 0;
+        font-size: 20px;
+    }
+    
+    
+    
+    .sc {
+        flex-direction: column;
+        padding: 30px 20px;
+        margin: 20px 0;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .sc img {
+        max-width: 80%;
+        margin: 0 auto;
+    }
+    
+    .title {
+        text-align: center;
+        padding: 0;
+    }
+    
+    
+   
+     
+    
+    .card-item {
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        gap: 0px;
+        margin: 10px 0px;
+      
+    }
+
+
+    .card-svg p {
+        font-size: 12px;
+    }
+    
+    .card-svg svg {
+        width: 10px;
+        height:100px;
+        padding: 12px;
+    }
+     
+
+
+    .hadaf-section {
+        
+        margin-top: 70px;
+    }
+    
+    
+    
+    
+    
+    .content {
+        flex-direction: row;
+        padding: 50px;
+        margin: 150px 0;
+        gap: 20px;
+    }
+
+
+    
+    .content h1 {
+        font-size: 30px;
+        
+    }
+    
+    .content p {
+        font-size: 20px;
+    }
+    
+    .box-content {
+        text-align: center;
+        padding: 12px 0px;
+        font-size:17px;
+    }
+
+    .paragraf {
+        margin-top: 40px;
+        padding: 0 10px;
+    }
+    
+    .img-section {
+        display: grid;
+        grid-template-columns:repeat(2,1fr);
+        gap: 20px;
+        padding: 20px 0;
+        margin: 0;
+    }
+    
+    .img-div {
+        width: 90%;
+        margin: 20px auto;
+    }
+    
+    .img-div img {
+        width: 100%;
+        height: 400px;
+    }
+    
+    .btn-pr{
+        margin: 20px auto;
+        padding: 10px 25px;
+        margin-left: 260px;
+        font-size: 16px;
+    }
+    
+    .finish-section {
+        margin-top: 150px;
+        font-size: 24px;
+    }
+    
+    .finish-three {
+        flex-direction: row;
+        gap: 20px;
+        margin: 20px 0;
+    }
+    
+    .finish-three-box {
+        width: 100%;
+    }
+    
+    .finish-three-box img {
+        height: 200px;
+        width: 100%;
+    }
+
+    .p{
+        margin-left: 220px;
+        margin-top: 50px;
+        width:40%;
+        
+    }
+    
+    .footer-section {
+        display:flex;
+        flex-direction:column;
+        direction: rtl;
+        gap: 25px;
+        margin-right: 0;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    
+    .footer-font {
+        padding: 20px;
+    }
+    
+    .footer-font h3 {
+        font-size: 12px;
+
+    }
+
+    .footer svg{
+        margin-right: 150px;
+        margin-top: 10px;
+    }
+}
+
+
+@media screen and (max-width:375px) {
+  
+
+    .card-item {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0px;
+        justify-content: center;
+      
+    }
+
+  
+
+
+    .card-svg p {
+        font-size: 12px;
+    }
+    
+    .card-svg svg {
+        width: 100px;
+        height:100px;
+        padding: 12px;
+    }
+
+    .hadaf-section{
+        margin-left: 350px;
+        display: flex;
+        flex-direction: column;
+
+       
+
+    }
+
+    .taki1{
+      padding: 0px 60px;
+      margin: 0px 100px;
+    }
+
+    .taki2{
+        width: 350px;
+        margin-right: 40px;
+    }
+
+    
+
+    
+
+    .title-hadaf{
+
+        display: flex;
+        flex-direction: column;
+
+     }
+
+     .img-section {
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        gap: 20px;
+        padding: 20px;
+        margin: 0;
+    
+    }
+    
+    .img-div {
+        width: 90%;
+        margin: 20px auto;
+    }
+    
+    .img-div img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .btn-pr{
+        margin: 20px auto;
+        padding: 10px 25px;
+        margin-left: 250px;
+        font-size: 16px;
+    }
+
+    
+
+    .finish-three{
+        
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .p{
+        margin-left: 50px;
+        margin-top: 50px;
+        width:80%;
+        
+    }
+
+    .footer-section {
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    padding: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+    justify-content:center;
+
+
+}
+
+.footer svg{
+        margin-right: 40px;
+        margin-top: 10px;
+    }
+
+    
+}
+
+@media screen and ( max-width: 390px){
+
+     .card-item {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0px;
+        margin: 10px 0px;
+      
+    }
+
+
+    .card-svg p {
+        font-size: 12px;
+    }
+    
+    .card-svg svg {
+        width: 150px;
+        height:100px;
+        padding: 12px;
+    }
+
+    .title-hadaf{
+        justify-content: end;
+    }
+
+     .img-section {
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        gap: 20px;
+        padding: 20px 0;
+        margin: 0;
+    }
+    
+    .img-div {
+        width: 90%;
+        margin: 20px auto;
+    }
+    
+    .img-div img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .btn-pr{
+        margin: 20px auto;
+        padding: 10px 25px;
+        margin-left: 50px;
+        font-size: 16px;
+    }
+
+    
+
+    .finish-three{
+        
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .p{
+        margin-left: 50px;
+        margin-top: 50px;
+        width:80%;
+        
+    }
+
+    .footer-section {
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    padding: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+    justify-content:center;
+
+
+}
+
+.footer svg{
+        margin-right: 40px;
+        margin-top: 10px;
+    }
+
+    
+   .content{
+
+    display:flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+   }
+
+   .start h1{
+    font-size: 15px;
+   }
+
+   
+    
+    .box-content{
+        padding: 0px 10px;
+    }
+
+
+}
+
+
+
+@media screen and ( max-width: 414px){
+
+    
+    .card-item {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0px;
+        justify-content: center;
+      
+    }
+
+   
+
+
+    .card-svg p {
+        font-size: 12px;
+    }
+    
+    .card-svg svg {
+        width: 150px;
+        height:100px;
+        padding: 12px;
+    }
+
+    .title-hadaf{
+        justify-content: end;
+    }
+
+     .img-section {
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        gap: 20px;
+        padding: 20px 0;
+        margin: 0;
+    }
+    
+    .img-div {
+        width: 90%;
+        margin: 20px auto;
+    }
+    
+    .img-div img {
+        width: 100%;
+        height: 400px;
+    }
+
+     .hadaf-section{
+        margin-left: 350px;
+        display: flex;
+        flex-direction: column;
+
+       
+
+    }
+
+    .taki1{
+      padding: 0px 60px;
+      margin: 0px 100px;
+    }
+
+    .taki2{
+        width: 350px;
+        margin-right: 40px;
+    }
+
+    
+
+    
+
+    .title-hadaf{
+
+        display: flex;
+        flex-direction: column;
+
+     }
+
+
+    .btn-pr{
+        margin: 20px auto;
+        padding: 10px 25px;
+        margin-left: 50px;
+        font-size: 16px;
+    }
+
+    
+
+    .finish-three{
+        
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .p{
+        margin-left: 50px;
+        margin-top: 50px;
+        width:80%;
+        
+    }
+
+    .footer-section {
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    padding: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+    justify-content:center;
+
+
+}
+
+.footer svg{
+        margin-right: 40px;
+        margin-top: 10px;
+    }
+
+    
+   .content{
+
+    display:flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+   }
+
+   .start h1{
+    font-size: 15px;
+   }
+
+   
+    
+    .box-content{
+        padding: 0px 10px;
+    }
+
+
+}
+
+
+@media screen and ( max-width: 430px){
+
+     .card-item {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0px;
+        margin: 10px 0px;
+      
+    }
+
+
+    .card-svg p {
+        font-size: 12px;
+    }
+    
+    .card-svg svg {
+        width: 150px;
+        height:100px;
+        padding: 12px;
+    }
+
+    .title-hadaf{
+        justify-content: end;
+    }
+
+
+    
+    .hadaf-section{
+        margin-left: 350px;
+        display: flex;
+        flex-direction: column;
+
+       
+
+    }
+
+    .taki1{
+      padding: 0px 60px;
+      margin: 0px 100px;
+    }
+
+    .taki2{
+        width: 350px;
+        margin-right: 40px;
+    }
+
+    
+
+    
+
+    .title-hadaf{
+
+        display: flex;
+        flex-direction: column;
+
+     }
+
+     .img-section {
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        gap: 20px;
+        padding: 20px 0;
+        margin: 0;
+    }
+    
+    .img-div {
+        width: 90%;
+        margin: 20px auto;
+    }
+    
+    .img-div img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .btn-pr{
+        margin: 20px auto;
+        padding: 10px 25px;
+        margin-left: 50px;
+        font-size: 16px;
+    }
+
+     
+    .card-item {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 0px;
+        justify-content: center;
+      
+    }
+
+   
+
+
+    .card-svg p {
+        font-size: 12px;
+    }
+    
+    .card-svg svg {
+        width: 150px;
+        height:100px;
+        padding: 12px;
+    }
+
+
+    
+
+    .finish-three{
+        
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .p{
+        margin-left: 50px;
+        margin-top: 50px;
+        width:80%;
+        
+    }
+
+    .footer-section {
+    display:grid;
+    grid-template-columns: repeat(1,1fr);
+    padding: 50px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+    justify-content:center;
+
+
+}
+
+.footer svg{
+        margin-right: 40px;
+        margin-top: 10px;
+    }
+
+    
+   .content{
+
+    display:flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+   }
+
+   .start h1{
+    font-size: 15px;
+   }
+
+   
+    
+    .box-content{
+        padding: 0px 10px;
+    }
+
+
+}
+
+
+
+@media screen and ( max-width: 1024px){
+
+
+   
+
+    .section{
+        display:flex;
+        flex-direction: column;
+    }
+
+    
+
+    .title-hadaf{
+        justify-content: end;
+    }
+
+     .img-section {
+        display: grid;
+        grid-template-columns:repeat(1,1fr);
+        gap: 20px;
+        padding: 20px 0;
+        margin: 0;
+    }
+    
+    .img-div {
+        width: 90%;
+        margin: 20px auto;
+    }
+    
+    .img-div img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .btn-pr{
+        margin: 20px auto;
+        padding: 50px 25px;
+        font-size: 30px;
+    }
+
+    
+
+    .finish-three{
+        
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+
+    .p{
+        margin-left: 50px;
+        margin-top: 50px;
+        width:80%;
+        
+    }
+
+    .footer-section {
+    display:flex;
+    padding: 50px;
+    font-size: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.363);
+    justify-content:center;
+
+
+}
+
+.footer svg{
+        margin-right: 40px;
+        margin-top: 10px;
+    }
+
+    
+   .content{
+
+    display:flex;
+    flex-direction:row;
+    padding: 10px;
+    margin: 200px 0px;
+    
+   }
+   
+  
+   .start h1{
+    font-size:20px;
+    
+   }
+
+   .start p{
+    font-size: 20px;
+
+   }
+
+   
+    
+    .box-content{
+        padding: 5px 20px;
+        margin-right: 10px;
+        font-size: 30px;
+
+    }
+
+    .footer-font{
+        font-size:500px;
+    }
+    
+
+
+}
+    
+
+
+
+
+
+
+
+
